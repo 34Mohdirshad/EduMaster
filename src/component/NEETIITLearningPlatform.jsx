@@ -22,7 +22,12 @@ const NEETIITLearningPlatform = () => {
             {
               name: 'Class 11 Physics',
               topics: [
-                { id: 'physical-world-measurement', name: 'Physical World & Measurement' },
+                { id: 'physical-world-measurement', 
+                 
+                 
+                 
+                 
+                 name: 'Physical World & Measurement' },
                 { id: 'units-dimensions', name: 'Units and Dimensions' },
                 { id: 'motion-straight-line', name: 'Motion in Straight Line' },
                 { id: 'motion-plane', name: 'Motion in a Plane' },
@@ -444,7 +449,7 @@ Make it highly educational, exam-oriented, and include relevant formulas, diagra
             </button>
             <Brain className="text-indigo-600" size={32} />
             <div>
-              <h1 className="text-2xl font-bold text-gray-800">EduMaster</h1>
+              <h1 className="text-2xl font-bold text-gray-800">NEET IIT</h1>
               <p className="text-xs text-gray-500">NEET & IIT-JEE Learning Platform</p>
             </div>
           </div>
